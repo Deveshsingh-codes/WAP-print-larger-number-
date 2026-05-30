@@ -1,0 +1,72 @@
+/* Terminologies of C used poggram */
+/* include - use to combine or join or to link */
+/* #include<stdio.h> is used for or represent header file formate*/
+/* <> in these signs we enter the file name as <stdio.h> is a file name */
+/* stdio stands for standard input output devices*/
+/* Conio stands for console input output 
+ the conio.h contains the following methods which are discussed below 
+ A) clrscr( ) ; it is a method that used to clear the console screen (output screen )
+ B) gech ( ) ; to hold the consol screen until the user presses any chaaracter from keybord.*/
+
+list of  header file
+ * Allo.h
+ *conio.h
+ *Errno.h
+ *graphi.h
+ *locale.h
+ *setjmp.h
+ *stdio.h
+ *strstr.h
+ *values.h
+ *float.h
+ *assert.h
+ *ctype.h
+ *fcnt.h
+ *io.h
+ *malloc.h
+ *share.h
+ *stdios.h
+ *sys/st.h
+ *bcd.h
+ *dir.h
+ *iomani.h
+ *math.h
+ *signac.h
+ *blos.h
+ *dirent.h
+ *fstrea.h
+ *mem.h
+ *stdarg.h
+ *sys/types.h
+ *comple.h
+ *dos.h
+ *generi.h
+ *limits.h
+ *proces.h
+ *stddef.h
+ *string.h
+ *time.h
+ *stream.h
+ 
+ /* THE MAIN() FUNCTIONS*/
+ /* main()
+  int main()
+  void main()
+  void main(void)
+  main(void)
+  int main (void)
+  
+  ***** void main()
+  {
+  
+  }  ******
+    
+  
+  
+  **** int main(){
+  
+  return 0;
+  }   ******* */
+
+  /* semicolon(;) is used fro end or terminaion of the programm*/
+  
